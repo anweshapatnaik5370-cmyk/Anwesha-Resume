@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anwesha Patnaik – Resume</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV BAR -->
+  <nav id="navbar">
+    <span class="nav-logo">AP</span>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#roles">Roles</a></li>
+      <li><a href="#skills">Skills</a></li>
+    </ul>
+    <a href="#" class="nav-cta">Download CV</a>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="about">
+    <div class="hero-bg-text">ANWESHA</div>
+    <div class="hero-content">
+      <p class="hero-tag">Business Student · Strategist · Builder</p>
+      <h1 class="hero-name">Anwesha<br /><em>Patnaik</em></h1>
+      <p class="hero-summary">
+        Dual-degree business student at <strong>IIM Bangalore</strong> &amp; BJB College, Bhubaneswar.
+        Elected Zonal Representative, event leader, and co-founder with a track record of
+        structured execution and stakeholder management. Driven by strategy, operations,
+        and growth-focused roles where analytical thinking creates measurable impact.
+      </p>
+      <div class="hero-links">
+        <a href="#projects" class="btn-primary">View Work</a>
+        <a href="#skills" class="btn-ghost">Skills &amp; Tools</a>
+      </div>
+    </div>
+    <div class="hero-aside">
+      <div class="stat-card">
+        <span class="stat-num">8.14</span>
+        <span class="stat-label">/ 10 CGPA</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">91%</span>
+        <span class="stat-label">Class XII · CBSE</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">2</span>
+        <span class="stat-label">Degrees in Parallel</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <div class="section-label">01 · Education</div>
+    <h2 class="section-title">Academic <em>Timeline</em></h2>
+    <div class="edu-grid">
+      <div class="edu-card" style="--accent:#c8a96e">
+        <div class="edu-year">2025 – 28</div>
+        <h3>BBA – Digital Business &amp; Entrepreneurship</h3>
+        <p class="edu-inst">Indian Institute of Management, Bangalore</p>
+        <span class="edu-badge">Ongoing</span>
+      </div>
+      <div class="edu-card" style="--accent:#8b6f5e">
+        <div class="edu-year">2024 – 27</div>
+        <h3>B.Com (Honours)</h3>
+        <p class="edu-inst">BJB College, Bhubaneswar</p>
+        <span class="edu-score">8.14 / 10</span>
+        <span class="edu-badge">Ongoing</span>
+      </div>
+      <div class="edu-card" style="--accent:#5e7a6f">
+        <div class="edu-year">2024 – 25</div>
+        <h3>Class XII · CBSE</h3>
+        <p class="edu-inst">KIIT International School</p>
+        <span class="edu-score">91%</span>
+      </div>
+      <div class="edu-card" style="--accent:#6b7d9e">
+        <div class="edu-year">2020 – 22</div>
+        <h3>Class X · ICSE</h3>
+        <p class="edu-inst">Loyola School</p>
+        <span class="edu-score">85%</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section section-dark">
+    <div class="section-label">02 · Projects</div>
+    <h2 class="section-title">Selected <em>Work</em></h2>
+    <div class="projects-grid">
+      <article class="project-card featured">
+        <div class="project-tag">Venture Challenge · 2026</div>
+        <h3>Capital-Constrained Rapid Venture Challenge</h3>
+        <p class="project-sub">₹250 Initiative</p>
+        <p class="project-desc">
+          Deployed ₹250 initial capital within 30 minutes to generate maximum revenue
+          through rapid opportunity identification and on-ground sales execution.
+          Conducted demand scanning, selected high-turnover products based on margin
+          potential, and structured dynamic pricing under real-time constraints.
+          Documented decision rationale, customer response patterns, and margin
+          analysis in a structured performance report.
+        </p>
+        <div class="project-tags">
+          <span>Sales Execution</span>
+          <span>Dynamic Pricing</span>
+          <span>Margin Analysis</span>
+        </div>
+      </article>
+      <article class="project-card">
+        <div class="project-tag">Research · 2025</div>
+        <h3>Market Feasibility: Gen Z Fashion × Traditional Odia Textiles</h3>
+        <ul class="project-list">
+          <li>On-ground field research in Maniabandha handloom cluster — production capacity &amp; artisan cost structures</li>
+          <li>Consumer demand analysis among urban youth — preference gaps &amp; pricing sensitivity</li>
+          <li>Value chain inefficiency study — middlemen margins &amp; scalability constraints</li>
+          <li>Strategic insights on product positioning and operational feasibility</li>
+        </ul>
+        <div class="project-tags">
+          <span>Primary Research</span>
+          <span>Market Analysis</span>
+          <span>Strategy</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ROLES -->
+  <section id="roles" class="section">
+    <div class="section-label">03 · Roles &amp; Experience</div>
+    <h2 class="section-title">Positions of <em>Responsibility</em></h2>
+    <div class="roles-list">
+      <div class="role-item">
+        <div class="role-icon">◈</div>
+        <div class="role-body">
+          <h3>Zone Representative (ZR)</h3>
+          <p>Elected student representative acting as liaison between student body and program leadership. Facilitated communication, coordinated initiatives, and drove structured engagement across cohorts at IIM Bangalore.</p>
+        </div>
+      </div>
+      <div class="role-item">
+        <div class="role-icon">◈</div>
+        <div class="role-body">
+          <h3>Organizing Committee Member &amp; Anchor · Garry Davis World Parliament (MUN)</h3>
+          <p>Led delegate coordination, session flow, and on-ground execution for an NGO-led Model United Nations conference. Anchored formal proceedings, moderated committee transitions, and managed real-time stakeholder engagement.</p>
+        </div>
+      </div>
+      <div class="role-item">
+        <div class="role-icon">◈</div>
+        <div class="role-body">
+          <h3>Organizing Committee Member · NOVA (ZR Event)</h3>
+          <p>Managed cross-functional event logistics — participant coordination, timeline execution, and team alignment. Contributed to planning strategy and operational troubleshooting during live rollout.</p>
+        </div>
+      </div>
+      <div class="role-item">
+        <div class="role-icon">◈</div>
+        <div class="role-body">
+          <h3>Co-Founder · Orive (Gen Z × Traditional Textile Venture)</h3>
+          <p>Conceptualized a cultural-fashion startup integrating Gen Z aesthetics with traditional Odia textiles. Conducted field research in Maniabandha and mediated co-founder strategic alignment before venture dissolution.</p>
+        </div>
+      </div>
+      <div class="role-item">
+        <div class="role-icon">◈</div>
+        <div class="role-body">
+          <h3>The Decision Nexus · IIM Shillong, 2026</h3>
+          <p>Advanced to the third evaluation round among 17 teams through structured problem-solving and strategic analysis. Contributed to market assessment, financial evaluation, and solution structuring under competitive time constraints.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-dark">
+    <div class="section-label">04 · Skills &amp; Tools</div>
+    <h2 class="section-title">What I <em>Bring</em></h2>
+    <div class="skills-wrapper">
+      <div class="skills-col">
+        <h4 class="skills-heading">Core Skills</h4>
+        <div class="skills-chips">
+          <span>Project Management</span>
+          <span>Communication</span>
+          <span>Marketing</span>
+          <span>Sales</span>
+          <span>Finance</span>
+          <span>Product Management</span>
+          <span>Negotiations</span>
+          <span>Strategic Analysis</span>
+          <span>Stakeholder Management</span>
+        </div>
+      </div>
+      <div class="skills-col">
+        <h4 class="skills-heading">Tools &amp; Technology</h4>
+        <div class="skills-chips tech">
+          <span>Python</span>
+          <span>React</span>
+          <span>Java</span>
+          <span>PowerBI</span>
+          <span>Google Analytics</span>
+          <span>SEO / SMM</span>
+          <span>ChatGPT</span>
+          <span>Canva</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Anwesha Patnaik · Bhubaneswar, Odisha</p>
+    <p class="footer-sub">IIM Bangalore · BJB College</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
